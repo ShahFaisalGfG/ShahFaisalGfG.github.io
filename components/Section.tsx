@@ -1,31 +1,28 @@
-"use client";
-
 import type { ReactNode } from "react";
-import { motion } from "motion/react";
 
 export default function Section({
   id,
+  eyebrow,
   title,
+  description,
   children,
 }: {
   id: string;
+  eyebrow: string;
   title: string;
+  description?: string;
   children: ReactNode;
 }) {
   return (
-    <motion.section
-      id={id}
-      className="scroll-mt-16 py-16 first:pt-0"
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.5, ease: "easeOut" }}
-    >
-      <h2 className="text-foreground mb-8 text-sm font-semibold tracking-widest uppercase">
-        <span className="text-accent font-mono">{"// "}</span>
-        {title}
-      </h2>
-      {children}
-    </motion.section>
+    <section id={id} aria-labelledby={`${id}-title`} className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+      <header className="reveal max-w-2xl">
+        <p className="text-accent font-mono text-xs font-medium tracking-[0.18em] uppercase">{eyebrow}</p>
+        <h2 id={`${id}-title`} className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+          {title}
+        </h2>
+        {description && <p className="text-muted mt-4 text-base leading-relaxed sm:text-lg">{description}</p>}
+      </header>
+      <div className="reveal mt-12">{children}</div>
+    </section>
   );
 }

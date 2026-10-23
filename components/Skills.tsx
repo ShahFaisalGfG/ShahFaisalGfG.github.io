@@ -3,19 +3,14 @@ import { skills } from "@/lib/content";
 
 export default function Skills() {
   return (
-    <Section id="skills" title="Skills">
-      <div className="grid gap-6 sm:grid-cols-2">
+    <Section id="skills" eyebrow="Skills" title="What I work with">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((group) => (
-          <div key={group.category}>
-            <h3 className="text-foreground text-sm font-medium">
-              {group.category}
-            </h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
+          <div key={group.category} className="glass rounded-2xl p-6">
+            <h3 className="font-medium">{group.category}</h3>
+            <ul className="mt-4 flex flex-wrap gap-2">
               {group.items.map((item) => (
-                <li
-                  key={item}
-                  className="text-muted border-border hover:border-accent hover:text-accent rounded px-2 py-1 font-mono text-xs transition-colors"
-                >
+                <li key={item} className="text-muted rounded-md bg-white/[0.05] px-2.5 py-1 font-mono text-xs">
                   {item}
                 </li>
               ))}
