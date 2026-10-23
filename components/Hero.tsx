@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from "./icons";
-import { openSource, profile, stack } from "@/lib/content";
+import { dayToDay, featuredProjects, profile } from "@/lib/content";
 
 const socials = [
   { href: profile.github, label: "GitHub", Icon: GitHubIcon },
@@ -40,8 +40,8 @@ export default function Hero() {
             className="rise mt-3 text-[2.5rem] leading-[1.06] font-semibold tracking-[-0.035em] text-balance sm:text-5xl lg:text-[3.35rem]"
             style={{ animationDelay: "0.12s" }}
           >
-            I build <span className="text-gradient">backend systems</span> in Python, and the{" "}
-            <span className="text-gradient">AI features</span> that run on them.
+            I build <span className="text-gradient">AI automation</span> and the{" "}
+            <span className="text-gradient">full stack</span> it runs on.
           </h1>
           <p
             className="rise text-muted mt-6 max-w-xl text-lg leading-relaxed"
@@ -92,19 +92,19 @@ export default function Hero() {
         </div>
 
         <aside
-          aria-label="Open-source projects"
+          aria-label="Featured projects"
           className="rise glass relative min-w-0 rounded-3xl p-2 shadow-[0_40px_100px_-40px_rgb(0_0_0/0.9)]"
           style={{ animationDelay: "0.2s" }}
         >
           <div className="flex items-center justify-between px-4 pt-3 pb-2">
-            <p className="text-sm font-medium">Built in my own time</p>
-            <span className="text-subtle font-mono text-xs">open source</span>
+            <p className="text-sm font-medium">Featured projects</p>
+            <span className="text-subtle font-mono text-xs">client and open source</span>
           </div>
           <ul className="flex flex-col">
-            {openSource.map((project) => (
+            {featuredProjects.map((project) => (
               <li key={project.name}>
                 <a
-                  href={project.repo}
+                  href={project.href}
                   target="_blank"
                   rel="noreferrer"
                   className="group flex items-center gap-4 rounded-2xl px-3 py-3 transition-colors hover:bg-white/[0.04]"
@@ -118,10 +118,12 @@ export default function Hero() {
                     unoptimized
                   />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-medium">{project.name}</span>
-                    <span className="text-muted block truncate text-sm">{project.tagline}</span>
+                    <span className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                      <span className="font-medium">{project.name}</span>
+                      <span className="text-subtle font-mono text-[11px]">{project.status}</span>
+                    </span>
+                    <span className="text-muted mt-0.5 block text-sm leading-snug">{project.tagline}</span>
                   </span>
-                  <span className="text-subtle hidden shrink-0 font-mono text-xs sm:block">{project.status}</span>
                   <ArrowUpRight
                     size={16}
                     className="text-subtle group-hover:text-foreground shrink-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -136,9 +138,9 @@ export default function Hero() {
       <div className="rise mx-auto mt-20 max-w-6xl px-5 sm:mt-24 sm:px-8" style={{ animationDelay: "0.4s" }}>
         <p className="text-subtle font-mono text-xs tracking-[0.18em] uppercase">Day to day</p>
         <ul className="mt-4 flex flex-wrap gap-2">
-          {stack.map((tech) => (
-            <li key={tech} className="glass text-muted rounded-full px-3.5 py-1.5 text-sm">
-              {tech}
+          {dayToDay.map((area) => (
+            <li key={area} className="glass text-foreground/85 rounded-full px-4 py-2 text-sm">
+              {area}
             </li>
           ))}
         </ul>

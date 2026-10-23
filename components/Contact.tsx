@@ -19,7 +19,7 @@ export default function Contact() {
         </div>
         <p className="text-accent font-mono text-xs font-medium tracking-[0.18em] uppercase">Contact</p>
         <h2 id="contact-title" className="mt-3 max-w-2xl text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
-          Open to backend Python roles.
+          Open to AI developer roles.
         </h2>
         <p className="text-muted mt-5 max-w-xl text-lg leading-relaxed">The fastest way to reach me is email.</p>
         <a

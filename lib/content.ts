@@ -1,12 +1,10 @@
 export const profile = {
   name: "Shah Faisal",
-  role: "Software Engineer",
-  focus: "Backend development and AI integration",
+  role: "AI Developer",
   location: "Lahore, Pakistan",
-  current: "Backend at Meissasoft",
-  headline: "I build backend systems in Python, and the AI features that run on them.",
+  current: "AI developer at Meissasoft",
   intro:
-    "FastAPI services and SQL data models, plus LLMs and agentic AI workflows on top of them with LangChain. I've also worked on payments: a Finix integration for card tokenization and webhook reconciliation, and Oracle FLEXCUBE's core banking modules earlier in my career.",
+    "My day-to-day work is AI automation with LangChain on Anthropic and OpenAI models, and everything it runs on: system design, FastAPI backends on PostgreSQL, Next.js frontends, and AWS deployments. In my own time I build open-source tools, from an offline studio for speech recognition, translation, and voice cloning to an Agent Skill that records product demos.",
   site: "https://shahfaisalgfg.github.io",
   email: "shahfaisalgfg@gmail.com",
   github: "https://github.com/ShahFaisalGfG",
@@ -14,18 +12,7 @@ export const profile = {
   whatsapp: "https://wa.me/+923217032390",
 };
 
-export const stack = [
-  "Python",
-  "FastAPI",
-  "PostgreSQL",
-  "LangChain",
-  "Celery",
-  "Redis",
-  "Docker",
-  "AWS",
-  "TypeScript",
-  "C++",
-];
+export const dayToDay = ["AI automation", "AWS deployments", "Backend", "Frontend", "System design"];
 
 export type Experience = {
   company: string;
@@ -38,14 +25,14 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "Meissasoft",
-    title: "Backend Python Developer",
+    title: "AI and Backend Developer",
     period: "Jan 2026 - Present",
     current: true,
     points: [
-      "Build and maintain backend services in Python with FastAPI",
-      "Work with PostgreSQL and other SQL databases for application data",
-      "Build LangChain-based AI features into product workflows",
-      "Run background work with Celery and Redis, deployed with Docker",
+      "Build AI automation with LangChain on Anthropic and OpenAI models, including agents that handle sales conversations on their own",
+      "Design systems and build backend services in Python with FastAPI on PostgreSQL",
+      "Build frontends in Next.js and React",
+      "Deploy to AWS ECS with Docker and GitHub Actions, and run background work with Celery and Redis",
     ],
   },
   {
@@ -70,6 +57,7 @@ export type WorkProject = {
   image: string;
   imageAlt: string;
   link?: { label: string; href: string };
+  featured?: boolean;
 };
 
 export const workProjects: WorkProject[] = [
@@ -123,6 +111,33 @@ export type OpenSourceProject = {
 
 export const openSource: OpenSourceProject[] = [
   {
+    name: "CC-Gen-Ultimate",
+    tagline: "Offline subtitle and dubbing studio",
+    description:
+      "Transcribes any video or audio with Whisper, translates and transliterates the result (Roman Urdu included), and dubs it with voice cloning in 13 languages. Everything runs on your PC.",
+    stack: ["Python", "PySide6", "faster-whisper", "PyTorch"],
+    image: "/images/projects/ccgen.jpg",
+    imageAlt: "CC-Gen-Ultimate Generate tab with five videos and a podcast queued for Whisper transcription",
+    icon: "/images/icons/ccgen.png",
+    accent: ["#ec4899", "#8b5cf6"],
+    status: "Windows app",
+    repo: "https://github.com/ShahFaisalGfG/CC-Gen-Ultimate",
+  },
+  {
+    name: "Demo Video",
+    tagline: "Narrated product demos, recorded by your coding agent",
+    description:
+      "An Agent Skill for Claude Code, Codex, and Cursor that records websites and desktop apps, narrates them with a local Piper voice, adds synced captions, and checks the final video shows what the narration says.",
+    stack: ["Node.js", "Playwright", "FFmpeg", "Piper"],
+    image: "/images/projects/demovideo.jpg",
+    imageAlt: "Demo Video pipeline: a prompt to the coding agent, then record, narrate, caption, and verify",
+    icon: "/images/icons/demovideo.svg",
+    accent: ["#14b8a6", "#0ea5e9"],
+    status: "Agent Skill",
+    repo: "https://github.com/ShahFaisalGfG/demo-video",
+    download: { label: "Download v1.5.0", href: "https://github.com/ShahFaisalGfG/demo-video/releases/latest" },
+  },
+  {
     name: "gfgLock",
     tagline: "File and folder encryption for Windows",
     description:
@@ -138,19 +153,6 @@ export const openSource: OpenSourceProject[] = [
     install: "winget install gfgRoyal.gfgLock",
   },
   {
-    name: "CC-Gen-Ultimate",
-    tagline: "Offline subtitle and dubbing studio",
-    description:
-      "Transcribes any video or audio with Whisper, translates and transliterates the result (Roman Urdu included), and dubs it with voice cloning in 13 languages. Everything runs on your PC.",
-    stack: ["Python", "PySide6", "faster-whisper", "PyTorch"],
-    image: "/images/projects/ccgen.jpg",
-    imageAlt: "CC-Gen-Ultimate Generate tab with five videos and a podcast queued for Whisper transcription",
-    icon: "/images/icons/ccgen.png",
-    accent: ["#ec4899", "#8b5cf6"],
-    status: "Windows app",
-    repo: "https://github.com/ShahFaisalGfG/CC-Gen-Ultimate",
-  },
-  {
     name: "gfg Typeface",
     tagline: "Fonts and text size for every site",
     description:
@@ -163,20 +165,6 @@ export const openSource: OpenSourceProject[] = [
     status: "Browser extension",
     repo: "https://github.com/ShahFaisalGfG/gfgTypeface",
     download: { label: "Download v4.0.0", href: "https://github.com/ShahFaisalGfG/gfgTypeface/releases/latest" },
-  },
-  {
-    name: "Demo Video",
-    tagline: "Narrated product demos, recorded by your coding agent",
-    description:
-      "An Agent Skill for Claude Code, Codex, and Cursor that records websites and desktop apps, narrates them with a local Piper voice, adds synced captions, and checks the final video shows what the narration says.",
-    stack: ["Node.js", "Playwright", "FFmpeg", "Piper"],
-    image: "/images/projects/demovideo.jpg",
-    imageAlt: "Demo Video pipeline: a prompt to the coding agent, then record, narrate, caption, and verify",
-    icon: "/images/icons/demovideo.svg",
-    accent: ["#14b8a6", "#0ea5e9"],
-    status: "Agent Skill",
-    repo: "https://github.com/ShahFaisalGfG/demo-video",
-    download: { label: "Download v1.5.0", href: "https://github.com/ShahFaisalGfG/demo-video/releases/latest" },
   },
   {
     name: "YouTube Video Downloader",
@@ -208,22 +196,33 @@ export const moreProjects = [
   },
 ];
 
-export const skills = [
+export type SkillGroup = {
+  category: string;
+  items: string[];
+  wide?: boolean;
+};
+
+export const skills: SkillGroup[] = [
+  {
+    category: "AI",
+    items: ["LangChain", "LLM agents", "Agentic AI", "Anthropic API", "OpenAI API", "Whisper", "PyTorch", "Text-to-speech"],
+    wide: true,
+  },
   {
     category: "Languages",
-    items: ["Python", "SQL", "TypeScript", "C++"],
+    items: ["Python", "SQL", "TypeScript", "JavaScript", "C#", "C++"],
   },
   {
     category: "Backend",
     items: ["FastAPI", "Celery", "Redis", "REST APIs", "JWT auth"],
   },
   {
-    category: "Data",
-    items: ["PostgreSQL", "SQLAlchemy", "SQLModel", "Alembic"],
+    category: "Frontend",
+    items: ["React", "Next.js", "Tailwind CSS"],
   },
   {
-    category: "AI tooling",
-    items: ["LangChain", "LLMs", "Agentic AI", "OpenAI API", "Anthropic API", "Whisper", "PyTorch"],
+    category: "Data",
+    items: ["PostgreSQL", "SQLAlchemy", "SQLModel", "Alembic"],
   },
   {
     category: "Infra",
@@ -233,4 +232,16 @@ export const skills = [
     category: "Desktop and tooling",
     items: ["PySide6 and QML", "Inno Setup", "winget", "Playwright"],
   },
+];
+
+export type FeaturedProject = {
+  name: string;
+  tagline: string;
+  status: string;
+  href: string;
+  icon: string;
+};
+
+export const featuredProjects: FeaturedProject[] = [
+  ...openSource.map(({ name, tagline, status, repo, icon }) => ({ name, tagline, status, href: repo, icon })),
 ];

@@ -81,7 +81,7 @@ export default function OpenSource() {
       id="open-source"
       eyebrow="Open source"
       title="Free tools I build and maintain"
-      description="Desktop apps for Windows, a browser extension, an AI agent skill, and a command-line tool. Every one is open source, runs on your own machine, and collects no data."
+      description="An offline AI studio for speech, translation, and voice cloning, an Agent Skill for coding agents, and tools for Windows and the web. Every one is open source, runs on your own machine, and collects no data."
     >
       <div className="grid gap-6 lg:grid-cols-6">
         {openSource.map((project, index) => (

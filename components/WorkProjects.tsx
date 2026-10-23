@@ -8,7 +8,7 @@ export default function WorkProjects() {
     <Section
       id="work"
       eyebrow="Selected work"
-      title="Backends I've built for client products"
+      title="AI products and backends I've built for clients"
       description="Client and company projects. The code is private, so here is what each product does and the part I own."
     >
       <div className="flex flex-col gap-20 sm:gap-24">
@@ -33,6 +33,9 @@ export default function WorkProjects() {
               <p className="text-accent font-mono text-xs tracking-[0.14em] uppercase">{project.kind}</p>
               <div className="mt-3 flex flex-wrap items-center gap-3">
                 <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{project.name}</h3>
+                {project.featured && (
+                  <span className="bg-brand rounded-full px-2.5 py-1 text-xs font-medium text-white">Featured</span>
+                )}
                 <span className="border-border text-muted inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs">
                   <Lock size={12} aria-hidden />
                   Private code

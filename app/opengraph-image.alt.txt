@@ -1,1 +1,1 @@
-Shah Faisal, Software Engineer: backend and AI integration with Python, FastAPI, PostgreSQL, and LangChain, with the icons of gfgLock, CC-Gen-Ultimate, gfg Typeface, YouTube Video Downloader, and Demo Video.
+Shah Faisal, AI Developer: AI automation, AWS deployments, backend, frontend, and system design, with the icons of CC-Gen-Ultimate, Demo Video, gfgLock, gfg Typeface, and YouTube Video Downloader.
