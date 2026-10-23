@@ -226,7 +226,7 @@ export const skills: SkillGroup[] = [
   },
   {
     category: "Infra",
-    items: ["Docker", "GitHub Actions", "AWS (ECS, RDS)"],
+    items: ["Docker", "GitHub Actions", "AWS (ECS, RDS, SES)"],
   },
   {
     category: "Desktop and tooling",
