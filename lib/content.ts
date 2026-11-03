@@ -112,8 +112,8 @@ export const openSource: OpenSourceProject[] = [
     name: "Demo Video",
     tagline: "Narrated product demos, recorded by your coding agent",
     description:
-      "An Agent Skill for Claude Code, Codex, and Cursor that records websites and desktop apps, narrates them with a local Piper voice, adds synced captions, and checks the final video shows what the narration says.",
-    stack: ["Node.js", "Playwright", "FFmpeg", "Piper"],
+      "An Agent Skill for Claude Code, Codex, and Cursor that records websites and desktop apps, narrates them with a local Kokoro voice, adds synced captions, and checks the final video shows what the narration says.",
+    stack: ["Node.js", "Playwright", "FFmpeg", "Kokoro"],
     image: "/images/projects/demovideo.jpg",
     imageAlt: "Demo Video pipeline: a prompt to the coding agent, then record, narrate, caption, and verify",
     icon: "/images/icons/demovideo.svg",
