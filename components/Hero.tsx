@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from "./icons";
-import { dayToDay, featuredProjects, profile } from "@/lib/content";
+import { dayToDay, featuredProjects } from "@/lib/content";
+import { profile } from "@/lib/profile";
 
 const socials = [
   { href: profile.github, label: "GitHub", Icon: GitHubIcon },
@@ -98,7 +99,7 @@ export default function Hero() {
         >
           <div className="flex items-center justify-between px-4 pt-3 pb-2">
             <p className="text-sm font-medium">Featured projects</p>
-            <span className="text-subtle font-mono text-xs">client and open source</span>
+            <span className="text-subtle font-mono text-xs">open source</span>
           </div>
           <ul className="flex flex-col">
             {featuredProjects.map((project) => (

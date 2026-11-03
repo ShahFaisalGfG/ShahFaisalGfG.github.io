@@ -15,7 +15,7 @@ Open [http://localhost:3000](http://localhost:3000). Before pushing, run `npm ru
 
 ## Content
 
-All copy lives in `lib/content.ts`: the profile, the client work, the open-source projects, experience, and skills. Update that file rather than editing the components directly.
+All copy lives in `lib/`: `profile.ts` holds the name, introduction, and links, and `content.ts` holds the client work, the open-source projects, experience, and skills. Update those files rather than editing the components directly. The profile has its own file because the header runs in the browser, so anything it imports ships in the page's JavaScript.
 
 ## Layout
 

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { GitHubIcon } from "./icons";
-import { profile } from "@/lib/content";
+import { profile } from "@/lib/profile";
 
 const navLinks = [
   { href: "#work", label: "Work" },

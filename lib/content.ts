@@ -1,17 +1,3 @@
-export const profile = {
-  name: "Shah Faisal",
-  role: "AI Developer",
-  location: "Lahore, Pakistan",
-  current: "AI developer at Meissasoft",
-  intro:
-    "My day-to-day work is AI automation with LangChain on Anthropic and OpenAI models, and everything it runs on: system design, FastAPI backends on PostgreSQL, Next.js frontends, and AWS deployments. In my own time I build open-source tools, from an offline studio for speech recognition, translation, and voice cloning to an Agent Skill that records product demos.",
-  site: "https://shahfaisalgfg.github.io",
-  email: "shahfaisalgfg@gmail.com",
-  github: "https://github.com/ShahFaisalGfG",
-  linkedin: "https://www.linkedin.com/in/shahfaisalgfg",
-  whatsapp: "https://wa.me/+923217032390",
-};
-
 export const dayToDay = ["AI automation", "AWS deployments", "Backend", "Frontend", "System design"];
 
 export type Experience = {
@@ -29,7 +15,7 @@ export const experience: Experience[] = [
     period: "Jan 2026 - Present",
     current: true,
     points: [
-      "Build AI automation with LangChain on Anthropic and OpenAI models, including agents that handle sales conversations on their own",
+      "Build AI automation and LLM agents with LangChain on Anthropic and OpenAI models",
       "Design systems and build backend services in Python with FastAPI on PostgreSQL",
       "Build frontends in Next.js and React",
       "Deploy to AWS ECS with Docker and GitHub Actions, and run background work with Celery and Redis",
@@ -57,7 +43,6 @@ export type WorkProject = {
   image: string;
   imageAlt: string;
   link?: { label: string; href: string };
-  featured?: boolean;
 };
 
 export const workProjects: WorkProject[] = [
@@ -242,6 +227,10 @@ export type FeaturedProject = {
   icon: string;
 };
 
-export const featuredProjects: FeaturedProject[] = [
-  ...openSource.map(({ name, tagline, status, repo, icon }) => ({ name, tagline, status, href: repo, icon })),
-];
+export const featuredProjects: FeaturedProject[] = openSource.map(({ name, tagline, status, repo, icon }) => ({
+  name,
+  tagline,
+  status,
+  href: repo,
+  icon,
+}));

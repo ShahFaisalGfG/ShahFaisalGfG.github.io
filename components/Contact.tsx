@@ -1,6 +1,6 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from "./icons";
-import { profile } from "@/lib/content";
+import { profile } from "@/lib/profile";
 
 const links = [
   { href: profile.linkedin, label: "LinkedIn", detail: "in/shahfaisalgfg", Icon: LinkedInIcon },
