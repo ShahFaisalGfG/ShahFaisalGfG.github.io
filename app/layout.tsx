@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "AI developer in Lahore, Pakistan, building LLM agents and features with LangChain on Anthropic and OpenAI models, and the Python backends that run them: FastAPI, PostgreSQL, and Celery. Maker of CC-Gen-Ultimate, Demo Video, gfgLock, and gfg Typeface.";
+  "AI developer in Lahore, Pakistan, building LLM agents and features with LangChain on Anthropic and OpenAI models, and the Python backends that run them: FastAPI, PostgreSQL, and Celery. Maker of CC-Gen-Ultimate, Demo Video Studio, gfgLock, gfgRoyal Media Downloader, and gfg Typeface.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.site),
